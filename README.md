@@ -1,0 +1,2 @@
+# karzinka.bot
+karzinka
